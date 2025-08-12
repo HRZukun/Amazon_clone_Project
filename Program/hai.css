@@ -1,0 +1,20 @@
+body{
+    min-height: 100vh;
+    background-image:url("../image/luffy.png");
+     background-position: center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+.container{
+    height: 500px;
+    width:600px;
+    border: 2px solid rgb(41, 38, 37);
+    background-image:url("../image/Ball.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
